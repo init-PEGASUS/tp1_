@@ -1,0 +1,10 @@
+# fichiers compilés
+*.o
+*.exe
+*.out
+
+# dossiers
+.vscode/
+
+# autres
+*.log
